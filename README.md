@@ -2,7 +2,7 @@
 
 REST API untuk sistem pemesanan tiket bioskop, dibuat dengan **Spring Boot** sebagai Tugas Besar mata kuliah **Pemrograman Berorientasi Objek (PBO)**.
 
-API ini dipakai oleh frontend [MovTix](https://github.com/JeffryVisnu/MovTix) (React).
+API ini dipakai oleh frontend [movtix-cinema-booking-web](https://github.com/JeffryVisnu/movtix-cinema-booking-web) (React).
 
 ## ✨ Fitur
 
